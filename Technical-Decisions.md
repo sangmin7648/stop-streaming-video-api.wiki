@@ -1,5 +1,3 @@
-# Technical Decisions
----
 ## Translation of Youtube Category Id
 link to relavent api doc : https://developers.google.com/youtube/v3/docs/videoCategories
 
@@ -12,3 +10,5 @@ link to relavent api doc : https://developers.google.com/youtube/v3/docs/videoCa
 - category name differs depending on the language. However, the meaning is kept the same as categoryId is the unique identifier of a category
 - youtube api ref does not mention whether title of a category can change, so It'll be assumed immutable
 - in memory cache can be made at start up in order to reduce quota usage
+- there is a difference in the number of video categories that can be accessed depending on the region code
+  - for example KR has 31 categories where US has 32
