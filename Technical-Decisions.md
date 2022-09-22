@@ -1,4 +1,4 @@
-## Translation of Youtube Category Id
+## Conversion of Youtube Category Id to Category Title
 link to relavent api doc : https://developers.google.com/youtube/v3/docs/videoCategories
 
 - Youtube returns categoryId in number when requesting video meta data
